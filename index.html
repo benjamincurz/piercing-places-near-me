@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Piranha Tattoo & Piercing - Premier tattoo shop and piercing studio in Woodbridge, Ontario">
+    <title>Piranha Tattoo & Piercing | Woodbridge Tattoo Shop</title>
+    <style>
+        :root {
+            --primary: #000000;  /* Black */
+            --secondary: #fb3301; /* Red-orange */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://piranhatattoo.ca/wp-content/uploads/2023/02/a-good-tattoo-idea.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #e42900;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(254,46,0,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Piranha <span>Tattoo</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Premier Tattoo & Piercing Studio in Woodbridge</h2>
+            <p>Professional body art services in a clean, safe, and welcoming environment</p>
+            <a href="tel:+19056059191" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Finding the Best Piercing Places Near Me: A Complete Guide</h1>
+
+<p>
+If you’re looking for professional and safe <a href="https://piranhatattoo.ca/piercings/" title="piercing places near me">piercing places near me</a>, Piranha Tattoo offers a top-notch experience for body piercing in a clean and hygienic environment. Choosing the right piercing studio is crucial to ensure safety, proper technique, and aftercare. Whether it’s your first piercing or you’re adding to your collection, selecting a professional studio helps prevent infections, ensures proper placement, and guarantees high-quality jewelry that suits your style.
+</p>
+        <img src="https://piranhatattoo.ca/wp-content/uploads/2023/02/the-process-of-tattoo.jpg" alt="Tattoo artwork" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+           </div>
+<h2>Why Choosing a Professional Piercing Studio Matters</h2>
+<p>
+Body piercing is more than just a fashion statement; it’s a procedure that requires precision, hygiene, and expertise. A professional piercing studio adheres to strict health and safety standards, including sterilization of equipment, proper use of gloves, and following provincial health guidelines. Piranha Tattoo prioritizes client safety and comfort, ensuring that every piercing is performed by trained professionals using high-quality instruments and jewelry. This reduces the risk of complications and ensures a positive experience.
+</p>
+
+<h2>Types of Piercings Offered</h2>
+<p>
+A reputable piercing studio offers a variety of piercing options to cater to different preferences. Some popular types include:
+</p>
+
+<ul>
+  <li><strong>Earlobe Piercings:</strong> Classic and versatile, suitable for first-time piercings.</li>
+  <li><strong>Cartilage Piercings:</strong> Includes helix, tragus, conch, and rook piercings for a stylish look.</li>
+  <li><strong>Nose Piercings:</strong> Nostril and septum piercings add a unique aesthetic.</li>
+  <li><strong>Eyebrow and Lip Piercings:</strong> Enhance facial features with precise placement.</li>
+  <li><strong>Belly Button Piercings:</strong> Popular for body jewelry lovers looking for a subtle statement.</li>
+  <li><strong>Other Body Piercings:</strong> Includes tongue, nipple, and surface piercings, performed with specialized techniques.</li>
+</ul>
+
+<p>
+Piranha Tattoo provides professional guidance on each piercing type, including the best jewelry options, placement considerations, and aftercare instructions to ensure proper healing.
+</p>
+
+<h2>Hygiene and Safety Standards</h2>
+<p>
+Maintaining strict hygiene and safety standards is critical in any piercing studio. Studios like Piranha Tattoo follow rigorous sterilization procedures, using autoclaves to sterilize instruments, disposable gloves, and individually packaged needles. Proper cleaning of the studio environment and adherence to health regulations are essential to prevent infections and ensure client safety. Choosing a studio with high hygiene standards reduces risks and promotes faster healing.
+</p>
+
+<h2>Jewelry Options and Materials</h2>
+<p>
+The choice of jewelry is an important factor for both aesthetics and safety. High-quality materials, such as surgical steel, titanium, or gold, minimize allergic reactions and irritation. Piranha Tattoo offers a wide selection of jewelry that is safe, stylish, and suitable for each piercing type. Knowledgeable staff can help clients choose the correct size, gauge, and material for optimal comfort and longevity.
+</p>
+
+<h2>Aftercare and Healing Process</h2>
+<p>
+Proper aftercare is essential to ensure that piercings heal correctly and prevent complications. This includes cleaning the piercing with a saline solution, avoiding unnecessary contact, and following specific care instructions provided by the studio. Piranha Tattoo provides detailed aftercare guidelines and checks in with clients to monitor healing progress. Understanding the healing timeline and following professional advice significantly improves the outcome of your piercing.
+</p>
+
+<h2>Why Choose Local Piercing Studios</h2>
+<p>
+Choosing a local piercing studio provides convenience, accessibility, and the ability to receive ongoing support. Local studios are familiar with provincial health regulations and often have strong reputations within the community. Piranha Tattoo stands out as a trusted studio, offering professional expertise, a welcoming environment, and a commitment to client satisfaction. Being local also makes it easier to follow up on any questions or issues during the healing process.
+</p>
+
+<h2>Consultation and Personalized Advice</h2>
+<p>
+A professional piercing studio will offer consultations to discuss your preferences, anatomical considerations, and jewelry options. Personalized advice ensures the piercing is suitable for your body and lifestyle. Piranha Tattoo provides consultations to help clients make informed decisions about placement, jewelry selection, and aftercare, ensuring a safe and aesthetically pleasing result.
+</p>
+
+<h2>Conclusion</h2>
+<p>
+Finding reliable piercing places near me is crucial for a safe, professional, and satisfying piercing experience. Piranha Tattoo provides expert services, high-quality jewelry, and strict hygiene standards, ensuring every client enjoys a positive and secure piercing journey. By choosing a professional studio, clients can achieve beautiful piercings while minimizing risks and ensuring proper healing.
+</p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-search-location"></i>
+                <h3>Piercing Places Near Me</h3>
+                <p>Professional body piercing services with high-quality jewelry options.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Piercing Shops Near Me</h3>
+                <p>Top-rated piercing studio serving Woodbridge and surrounding areas.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Tattoo Artist</h3>
+                <p>Skilled artists specializing in custom tattoo designs of all styles.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-store"></i>
+                <h3>Tattoo Shop</h3>
+                <p>Clean, professional studio environment for all your tattoo needs.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-syringe"></i>
+                <h3>Body Piercing</h3>
+                <p>Expert piercing services with proper aftercare instructions.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-undo"></i>
+                <h3>Tattoo Cover-ups</h3>
+                <p>Transform existing tattoos into beautiful new artwork.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">Ready for your next tattoo or piercing? Contact us to book your appointment.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> +1 (905) 605-9191</p>
+                <p><strong>Email:</strong> piranhatattooshop@gmail.com</p>
+                <p><strong>Address:</strong> 3650 Langstaff Rd #9, Woodbridge, ON L4L 9A8, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+19056059191" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11517.022839572144!2d-79.5495754!3d43.8090551!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2fa361261965%3A0x89afaa4068ba38c2!2sPiranha%20Tattoo%20%26%20Piercing!5e0!3m2!1sen!2s!4v1735374227698!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Piranha</h3>
+                    <p>Professional tattoo and piercing studio committed to quality artwork and exceptional customer service.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <p>Custom Tattoos</p>
+                    <p>Body Piercing</p>
+                    <p>Tattoo Cover-ups</p>
+                    <p>Jewelry Sales</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>+1 (905) 605-9191</p>
+                    <p>piranhatattooshop@gmail.com</p>
+                    <p>3650 Langstaff Rd #9</p>
+                    <p>Woodbridge, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Piranha Tattoo & Piercing. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
